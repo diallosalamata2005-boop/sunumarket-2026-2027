@@ -15,7 +15,7 @@ void main(){
   note = 4.5;
 print(note != null ? "Note : $note/5" : "Pas encore noté");
 //Exercice 2.3 
-String? description;
+//String? description;
 print(description!.length);//Quand description vaut null, provoque une erreur à l'exécution
 // et le programme plante.
 description = "Un beau sac";
