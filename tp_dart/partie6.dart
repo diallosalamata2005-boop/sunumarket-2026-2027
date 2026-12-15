@@ -100,6 +100,13 @@ void main() {
   ajouterAuPanier(panier, 5);    
   retirerDuPanier(panier, 5);
   ajouterAuPanier(panier, 42);
-
   afficherRecu(panier, codePromo: 'TABASKI');
+    // Bonus 
+  print("\n--- 3 produits les moins chers ---");
+  var copie = [...catalogue];
+  copie.sort((a, b) => a['price'].compareTo(b['price']));
+
+  for (var p in copie.take(3)) {
+    print("${p['title']} : ${p['price'].toStringAsFixed(2)} €");
+  }
 }
